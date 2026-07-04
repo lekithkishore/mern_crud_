@@ -55,7 +55,9 @@ app.use(express.json());
 // --------------------------------------------------
 // ROUTE REGISTRATION
 // --------------------------------------------------
-
+app.get("/",(req,res)=>{
+    res.send("API Running Successfully");
+});
 // Import authentication-related routes
 // Handles user registration and login
 const authRoutes = require("./routes/authRoutes");
